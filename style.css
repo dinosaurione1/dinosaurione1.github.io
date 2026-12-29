@@ -90,3 +90,7 @@ pre code { padding: 0; background: none; }
 @media (prefers-reduced-motion: reduce) {
   body::before, .ticker div { animation: none; }
 }
+
+.last-updated { width: fit-content; margin: 1.5rem auto; padding: 0.5rem 1.25rem; background: var(--bar); font-size: 1.6rem; text-align: center; }
+.last-updated time { font-size: inherit; color: inherit; }
+.page-title { margin: 2rem 0 1rem; font-size: 2.2rem; font-weight: 500; }
