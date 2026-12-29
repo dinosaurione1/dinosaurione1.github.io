@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Blog</title>
+  <meta name="description" content="A short description of your blog.">
+  <link rel="stylesheet" href="style.css">
+  <script src="pixels.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="bar">
+      <h1><a href="index.html">arione</a></h1>
+      <nav aria-label="Main">
+        <a href="index.html" aria-current="page">Blog</a>
+        <a href="about.html">About-me</a>
+      </nav>
+    </header>
+
+    <main>
+      <canvas class="pixels" aria-hidden="true"></canvas>
+
+      <!-- Scrolling text: change both lines so they match. -->
+      <div class="ticker">
+        <div>
+          <span>your favorite line goes here / a lyric, a thought, a bad joke / your favorite line goes here / a lyric, a thought, a bad joke / </span>
+          <span aria-hidden="true">your favorite line goes here / a lyric, a thought, a bad joke / your favorite line goes here / a lyric, a thought, a bad joke / </span>
+        </div>
+      </div>
+
+      <div class="boxes">
+        <div class="box">
+          <p>one or two sentences about what you write and who it is for.</p>
+          <p class="updated">last updated: <time datetime="2026-12-29">29.12.2026</time></p>
+        </div>
+
+    <ul class="posts">
+      <li>
+        <time datetime="2026-12-29">29.12.2026</time>
+        <h2><a href="adding-a-post.html">How to add a new post</a></h2>
+        <p>Copy a file, change the words, and link it from the home page.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-29">29.12.2026</time>
+        <h2><a href="formatting-examples.html">Formatting you can use in a post</a></h2>
+        <p>Headings, lists, quotes, images and code, ready to copy.</p>
+      </li>
+      <li>
+        <time datetime="2026-12-29">29.12.2026</time>
+        <h2><a href="first-post.html">Your first post goes here</a></h2>
+        <p>A placeholder for you to replace with your own writing.</p>
+      </li>
+    </ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

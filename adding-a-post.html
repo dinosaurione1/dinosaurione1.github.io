@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to add a new post | My Blog</title>
+  <meta name="description" content="Copy a file, change the words, and link it from the home page.">
+  <link rel="stylesheet" href="style.css">
+  <script src="pixels.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="bar">
+      <a href="index.html">My Blog</a>
+      <nav aria-label="Main">
+        <a href="index.html">Blog</a>
+        <a href="about.html">About-me</a>
+      </nav>
+    </header>
+
+    <main>
+    <article>
+      <time datetime="2026-12-29">December 29, 2026</time>
+      <h1>How to add a new post</h1>
+      <p>Every post on this blog is one HTML file. Adding another takes three steps.</p>
+
+      <h2>1. Copy an existing post</h2>
+      <p>Duplicate any post, such as <code>first-post.html</code>, and rename it. The file name becomes part of the web address, so use lowercase words with hyphens, such as <code>my-first-trip.html</code>.</p>
+
+      <h2>2. Change the words</h2>
+      <p>Update the title and description near the top of the file, then the date, heading and paragraphs inside <code>&lt;article&gt;</code>.</p>
+
+      <h2>3. Link it from the home page</h2>
+      <p>In <code>index.html</code>, add an entry at the top of the list:</p>
+      <pre><code>&lt;li&gt;
+  &lt;time datetime="2027-01-15"&gt;15.01.2027&lt;/time&gt;
+  &lt;h2&gt;&lt;a href="my-first-trip.html"&gt;My first trip&lt;/a&gt;&lt;/h2&gt;
+  &lt;p&gt;One sentence about the post.&lt;/p&gt;
+&lt;/li&gt;</code></pre>
+      <p class="back"><a href="index.html">All posts</a></p>
+    </article>
+    </main>
+  </div>
+</body>
+</html>
