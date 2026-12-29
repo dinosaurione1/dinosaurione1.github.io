@@ -6,7 +6,7 @@ const lessMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 if (canvas) {
   const ctx = canvas.getContext("2d");
-  const name = document.querySelector("h1").textContent.trim().toUpperCase();
+  const name = (canvas.dataset.text || document.querySelector("h1").textContent).trim().toUpperCase();
   let cols, rows, size, letters, time = 0, pointer = null;
 
   const hash = (x, y, z = 0) => {
